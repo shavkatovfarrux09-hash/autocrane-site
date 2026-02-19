@@ -1,0 +1,164 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "img/uploads"
+public_folder: "/img/uploads"
+
+collections:
+  - name: "site"
+    label: "Сайт / Site"
+    files:
+      - file: "content/site.json"
+        label: "Контент сайта"
+        name: "content"
+        fields:
+          - { label: "Язык по умолчанию (ru или uz)", name: "default_lang", widget: "string", default: "ru" }
+          - { label: "Бренд", name: "brand", widget: "string" }
+
+          - label: "Контакты"
+            name: "contacts"
+            widget: "object"
+            fields:
+              - { label: "Телефон (как показывать)", name: "phone_display", widget: "string" }
+              - { label: "Телефон (для ссылки, без пробелов)", name: "phone_href", widget: "string" }
+              - { label: "Telegram (как показывать)", name: "telegram_display", widget: "string" }
+              - { label: "Telegram ссылка", name: "telegram_href", widget: "string" }
+
+          - label: "Товары (несколько)"
+            name: "products"
+            widget: "list"
+            summary: "{{fields.name_ru}} / {{fields.sku}}"
+            fields:
+              - { label: "ID (латиница, уникально)", name: "id", widget: "string" }
+              - { label: "Название RU", name: "name_ru", widget: "string" }
+              - { label: "Название UZ", name: "name_uz", widget: "string" }
+              - { label: "SKU", name: "sku", widget: "string" }
+              - { label: "Текст цены RU", name: "price_text_ru", widget: "string" }
+              - { label: "Текст цены UZ", name: "price_text_uz", widget: "string" }
+              - { label: "Остаток (в наличии)", name: "stock_count", widget: "number", value_type: "int", min: 0 }
+              - label: "Фото товара"
+                name: "gallery_images"
+                widget: "list"
+                fields:
+                  - { label: "Картинка", name: "src", widget: "image" }
+                  - { label: "Alt RU", name: "alt_ru", widget: "string", default: "Фото" }
+                  - { label: "Alt UZ", name: "alt_uz", widget: "string", default: "Rasm" }
+
+          - label: "Русский (RU)"
+            name: "ru"
+            widget: "object"
+            fields:
+              - label: "Меню RU"
+                name: "nav"
+                widget: "object"
+                fields:
+                  - { label: "Товары", name: "product", widget: "string" }
+                  - { label: "Корзина", name: "cart", widget: "string" }
+                  - { label: "Фото", name: "gallery", widget: "string" }
+                  - { label: "Заказать", name: "order", widget: "string" }
+                  - { label: "Редактировать", name: "edit", widget: "string" }
+
+              - { label: "Бейдж", name: "badge", widget: "string" }
+              - { label: "Заголовок", name: "headline", widget: "string" }
+              - { label: "Подзаголовок", name: "subheadline", widget: "text" }
+              - { label: "Кнопка 1", name: "cta_primary", widget: "string" }
+              - { label: "Кнопка 2", name: "cta_secondary", widget: "string" }
+
+              - { label: "Заголовок товаров", name: "products_title", widget: "string" }
+              - { label: "Подсказка товаров", name: "products_hint", widget: "string" }
+
+              - { label: "Лейбл цены", name: "price_label", widget: "string" }
+              - { label: "Лейбл остатка", name: "stock_label", widget: "string" }
+
+              - { label: "Заголовок корзины", name: "cart_title", widget: "string" }
+              - { label: "Корзина пустая", name: "cart_empty", widget: "string" }
+              - { label: "Колонка товар", name: "cart_item", widget: "string" }
+              - { label: "Колонка кол-во", name: "cart_qty", widget: "string" }
+              - { label: "Кнопка удалить", name: "cart_remove", widget: "string" }
+              - { label: "Итого", name: "cart_total", widget: "string" }
+              - { label: "Кнопка оформить", name: "cart_checkout", widget: "string" }
+
+              - { label: "Подсказка район", name: "district_hint", widget: "string" }
+
+              - { label: "Заголовок 'Фото'", name: "gallery_title", widget: "string" }
+              - { label: "Текст под 'Фото'", name: "gallery_lead", widget: "text" }
+
+              - { label: "Заголовок 'Заявка'", name: "order_title", widget: "string" }
+              - { label: "Текст 'Заявка'", name: "order_lead", widget: "text" }
+              - { label: "Заголовок карты", name: "order_region_title", widget: "string" }
+              - { label: "Подсказка карты", name: "order_region_hint", widget: "string" }
+
+              - label: "Форма RU"
+                name: "form"
+                widget: "object"
+                fields:
+                  - { label: "Имя", name: "name", widget: "string" }
+                  - { label: "Телефон", name: "phone", widget: "string" }
+                  - { label: "Регион", name: "region", widget: "string" }
+                  - { label: "Район", name: "district", widget: "string" }
+                  - { label: "Модель", name: "model", widget: "string" }
+                  - { label: "Комментарий", name: "message", widget: "string" }
+                  - { label: "Кнопка", name: "submit", widget: "string" }
+                  - { label: "Отправлено", name: "sent", widget: "string" }
+
+              - { label: "Футер (use {year})", name: "footer_text", widget: "string" }
+
+          - label: "O‘zbek (UZ)"
+            name: "uz"
+            widget: "object"
+            fields:
+              - label: "Menyu UZ"
+                name: "nav"
+                widget: "object"
+                fields:
+                  - { label: "Mahsulotlar", name: "product", widget: "string" }
+                  - { label: "Savat", name: "cart", widget: "string" }
+                  - { label: "Rasmlar", name: "gallery", widget: "string" }
+                  - { label: "Buyurtma", name: "order", widget: "string" }
+                  - { label: "Tahrirlash", name: "edit", widget: "string" }
+
+              - { label: "Badge", name: "badge", widget: "string" }
+              - { label: "Sarlavha", name: "headline", widget: "string" }
+              - { label: "Subheadline", name: "subheadline", widget: "text" }
+              - { label: "Tugma 1", name: "cta_primary", widget: "string" }
+              - { label: "Tugma 2", name: "cta_secondary", widget: "string" }
+
+              - { label: "Mahsulot sarlavhasi", name: "products_title", widget: "string" }
+              - { label: "Mahsulot ko‘rsatma", name: "products_hint", widget: "string" }
+
+              - { label: "Narx yorlig‘i", name: "price_label", widget: "string" }
+              - { label: "Qoldiq yorlig‘i", name: "stock_label", widget: "string" }
+
+              - { label: "Savat sarlavhasi", name: "cart_title", widget: "string" }
+              - { label: "Savat bo‘sh", name: "cart_empty", widget: "string" }
+              - { label: "Ustun mahsulot", name: "cart_item", widget: "string" }
+              - { label: "Ustun soni", name: "cart_qty", widget: "string" }
+              - { label: "O‘chirish", name: "cart_remove", widget: "string" }
+              - { label: "Jami", name: "cart_total", widget: "string" }
+              - { label: "Ariza tugmasi", name: "cart_checkout", widget: "string" }
+
+              - { label: "Tuman ko‘rsatma", name: "district_hint", widget: "string" }
+
+              - { label: "Rasmlar sarlavhasi", name: "gallery_title", widget: "string" }
+              - { label: "Rasmlar matni", name: "gallery_lead", widget: "text" }
+
+              - { label: "Ariza sarlavhasi", name: "order_title", widget: "string" }
+              - { label: "Ariza matni", name: "order_lead", widget: "text" }
+              - { label: "Hudud xarita sarlavhasi", name: "order_region_title", widget: "string" }
+              - { label: "Xarita ko‘rsatma", name: "order_region_hint", widget: "string" }
+
+              - label: "Forma UZ"
+                name: "form"
+                widget: "object"
+                fields:
+                  - { label: "Ism", name: "name", widget: "string" }
+                  - { label: "Telefon", name: "phone", widget: "string" }
+                  - { label: "Hudud", name: "region", widget: "string" }
+                  - { label: "Tuman", name: "district", widget: "string" }
+                  - { label: "Model", name: "model", widget: "string" }
+                  - { label: "Izoh", name: "message", widget: "string" }
+                  - { label: "Tugma", name: "submit", widget: "string" }
+                  - { label: "Yuborildi", name: "sent", widget: "string" }
+
+              - { label: "Footer (use {year})", name: "footer_text", widget: "string" }

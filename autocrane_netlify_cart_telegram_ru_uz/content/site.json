@@ -1,0 +1,404 @@
+{
+  "default_lang": "ru",
+  "brand": "AutoCrane Parts",
+  "contacts": {
+    "phone_display": "+998 97 926 77 78",
+    "phone_href": "+998979267778",
+    "telegram_display": "@Guestator",
+    "telegram_href": "https://t.me/Guestator"
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name_ru": "Блок крюковой (пример)",
+      "name_uz": "Ilgak bloki (misol)",
+      "sku": "AC-001",
+      "price_text_ru": "Цена по запросу",
+      "price_text_uz": "Narx so‘rov bo‘yicha",
+      "stock_count": 12,
+      "gallery_images": [
+        {
+          "src": "img/uploads/sample-1.jpg",
+          "alt_ru": "Блок 1",
+          "alt_uz": "Blok 1"
+        },
+        {
+          "src": "img/uploads/sample-2.jpg",
+          "alt_ru": "Блок 2",
+          "alt_uz": "Blok 2"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name_ru": "Пульт управления (пример)",
+      "name_uz": "Boshqaruv pulti (misol)",
+      "sku": "AC-002",
+      "price_text_ru": "Цена по запросу",
+      "price_text_uz": "Narx so‘rov bo‘yicha",
+      "stock_count": 5,
+      "gallery_images": [
+        {
+          "src": "img/uploads/sample-3.jpg",
+          "alt_ru": "Пульт 1",
+          "alt_uz": "Pult 1"
+        },
+        {
+          "src": "img/uploads/sample-4.jpg",
+          "alt_ru": "Пульт 2",
+          "alt_uz": "Pult 2"
+        }
+      ]
+    }
+  ],
+  "districts": {
+    "Toshkent sh. / Ташкент г.": [
+      "Chilonzor",
+      "Yunusobod",
+      "Mirzo Ulug‘bek",
+      "Yakkasaroy",
+      "Shayxontohur",
+      "Olmazor",
+      "Sergeli",
+      "Uchtepa",
+      "Bektemir",
+      "Yashnobod",
+      "Mirobod"
+    ],
+    "Toshkent vil. / Ташкент обл.": [
+      "Angren",
+      "Bekobod",
+      "Bo‘ka",
+      "Bo‘stonliq",
+      "Chinoz",
+      "Qibray",
+      "Ohangaron",
+      "Oqqo‘rg‘on",
+      "Parkent",
+      "Piskent",
+      "Quyi Chirchiq",
+      "O‘rta Chirchiq",
+      "Yuqori Chirchiq",
+      "Zangiota",
+      "Yangiyo‘l"
+    ],
+    "Samarqand / Самарканд": [
+      "Samarqand sh.",
+      "Bulung‘ur",
+      "Ishtixon",
+      "Jomboy",
+      "Kattaqo‘rg‘on",
+      "Narpay",
+      "Nurobod",
+      "Oqdaryo",
+      "Paxtachi",
+      "Payariq",
+      "Pastdarg‘om",
+      "Qo‘shrabot",
+      "Toyloq",
+      "Urgut"
+    ],
+    "Andijon / Андижан": [
+      "Andijon sh.",
+      "Asaka",
+      "Baliqchi",
+      "Bo‘z",
+      "Buloqboshi",
+      "Izboskan",
+      "Jalaquduq",
+      "Marhamat",
+      "Oltinko‘l",
+      "Paxtaobod",
+      "Qo‘rg‘ontepa",
+      "Shahrixon",
+      "Ulug‘nor",
+      "Xo‘jaobod"
+    ],
+    "Farg‘ona / Фергана": [
+      "Farg‘ona sh.",
+      "Beshariq",
+      "Bog‘dod",
+      "Buvayda",
+      "Dang‘ara",
+      "Farg‘ona t.",
+      "Furqat",
+      "Oltiariq",
+      "Qo‘shtepa",
+      "Quva",
+      "Rishton",
+      "So‘x",
+      "Toshloq",
+      "Uchko‘prik",
+      "Yozyovon"
+    ],
+    "Namangan / Наманган": [
+      "Namangan sh.",
+      "Chortoq",
+      "Chust",
+      "Kosonsoy",
+      "Mingbuloq",
+      "Norin",
+      "Pop",
+      "To‘raqo‘rg‘on",
+      "Uchqo‘rg‘on",
+      "Uychi",
+      "Yangiqo‘rg‘on"
+    ],
+    "Buxoro / Бухара": [
+      "Buxoro sh.",
+      "Buxoro t.",
+      "G‘ijduvon",
+      "Jondor",
+      "Kogon",
+      "Olot",
+      "Peshku",
+      "Qorako‘l",
+      "Qorovulbozor",
+      "Romitan",
+      "Shofirkon",
+      "Vobkent"
+    ],
+    "Navoiy / Навои": [
+      "Navoiy sh.",
+      "Karmana",
+      "Konimex",
+      "Navbahor",
+      "Nurota",
+      "Qiziltepa",
+      "Tomdi",
+      "Uchquduq",
+      "Xatirchi"
+    ],
+    "Qashqadaryo / Кашкадарья": [
+      "Qarshi sh.",
+      "Chiroqchi",
+      "Dehqonobod",
+      "G‘uzor",
+      "Kasbi",
+      "Kitob",
+      "Koson",
+      "Mirishkor",
+      "Muborak",
+      "Nishon",
+      "Qamashi",
+      "Shahrisabz",
+      "Yakkabog‘"
+    ],
+    "Surxondaryo / Сурхандарья": [
+      "Termiz sh.",
+      "Angor",
+      "Bandixon",
+      "Boysun",
+      "Denov",
+      "Jarqo‘rg‘on",
+      "Muzrabot",
+      "Oltinsoy",
+      "Qiziriq",
+      "Qumqo‘rg‘on",
+      "Sariosiyo",
+      "Sherobod",
+      "Sho‘rchi",
+      "Uzun"
+    ],
+    "Jizzax / Джизак": [
+      "Jizzax sh.",
+      "Arnasoy",
+      "Baxmal",
+      "Do‘stlik",
+      "Forish",
+      "G‘allaorol",
+      "Mirzacho‘l",
+      "Paxtakor",
+      "Yangiobod",
+      "Zafarobod",
+      "Zarbdor",
+      "Zomin"
+    ],
+    "Sirdaryo / Сырдарья": [
+      "Guliston sh.",
+      "Boyovut",
+      "Guliston t.",
+      "Mirzaobod",
+      "Oqoltin",
+      "Sardoba",
+      "Sayxunobod",
+      "Sirdaryo t.",
+      "Xovos",
+      "Yangiyer"
+    ],
+    "Xorazm / Хорезм": [
+      "Urganch sh.",
+      "Bog‘ot",
+      "Gurlan",
+      "Hazorasp",
+      "Khiva (Xiva)",
+      "Qo‘shko‘pir",
+      "Shovot",
+      "Urganch t.",
+      "Xonqa",
+      "Yangiariq",
+      "Yangibozor"
+    ],
+    "Qoraqalpog‘iston / Каракалпакстан": [
+      "Nukus sh.",
+      "Amudaryo",
+      "Beruniy",
+      "Chimboy",
+      "Ellikqala",
+      "Kegeyli",
+      "Qanliko‘l",
+      "Qo‘ng‘irot",
+      "Qorao‘zak",
+      "Shumanay",
+      "Taxtako‘pir",
+      "To‘rtko‘l",
+      "Xo‘jayli"
+    ]
+  },
+  "ru": {
+    "nav": {
+      "product": "Товары",
+      "specs": "Характеристики",
+      "gallery": "Фото",
+      "order": "Заказать",
+      "edit": "Редактировать",
+      "cart": "Корзина"
+    },
+    "badge": "Запчасти и аксессуары для автокрана • Подбор по модели",
+    "headline": "Запчасти для автокрана",
+    "subheadline": "Добавляй товары в корзину и укажи количество. Заявка придёт тебе в Telegram.",
+    "cta_primary": "Перейти к заказу",
+    "cta_secondary": "Смотреть фото",
+    "highlights": [
+      {
+        "title": "Подбор",
+        "text": "по модели/параметрам"
+      },
+      {
+        "title": "Доставка",
+        "text": "по Узбекистану"
+      },
+      {
+        "title": "Оплата",
+        "text": "удобным способом"
+      }
+    ],
+    "products_title": "Выберите запчасти",
+    "products_hint": "Нажми «В корзину». В корзине можно изменить количество.",
+    "stock_label": "Остаток",
+    "price_label": "Цена",
+    "cart_title": "Корзина",
+    "cart_empty": "Корзина пустая — добавь товары выше.",
+    "cart_item": "Товар",
+    "cart_qty": "Кол-во",
+    "cart_remove": "Удалить",
+    "cart_total": "Всего позиций",
+    "cart_checkout": "Оформить заявку",
+    "district_hint": "Сначала выбери регион, потом район.",
+    "specs_title": "Характеристики (пример)",
+    "spec_cards": [
+      {
+        "title": "Совместимость",
+        "text": "По модели автокрана и параметрам."
+      },
+      {
+        "title": "Состояние",
+        "text": "Новый / б/у."
+      },
+      {
+        "title": "Доставка",
+        "text": "По договоренности."
+      }
+    ],
+    "gallery_title": "Фото выбранного товара",
+    "gallery_lead": "Фото меняются по выбранному товару. Для каждого товара в админке можно добавить свои фото.",
+    "order_title": "Заявка",
+    "order_lead": "После отправки придёт сообщение в Telegram с телефоном, регионом, районом и корзиной.",
+    "order_region_title": "Выберите регион (Узбекистан)",
+    "order_region_hint": "Нажми на регион — он подставится в форму.",
+    "form": {
+      "name": "Имя",
+      "phone": "Телефон",
+      "region": "Регион",
+      "district": "Район / Туман",
+      "model": "Модель автокрана / параметры",
+      "message": "Комментарий",
+      "submit": "Отправить в Telegram",
+      "sent": "✅ Заявка отправлена!"
+    },
+    "footer_text": "© {year} AutoCrane Parts"
+  },
+  "uz": {
+    "nav": {
+      "product": "Mahsulotlar",
+      "specs": "Xususiyatlar",
+      "gallery": "Rasmlar",
+      "order": "Buyurtma",
+      "edit": "Tahrirlash",
+      "cart": "Savat"
+    },
+    "badge": "Avtokran ehtiyot qismlari • Model bo‘yicha tanlash",
+    "headline": "Avtokran ehtiyot qismlari",
+    "subheadline": "Mahsulotlarni savatga qo‘shing va sonini belgilang. Ariza Telegramga keladi.",
+    "cta_primary": "Buyurtmaga o‘tish",
+    "cta_secondary": "Rasmlarni ko‘rish",
+    "highlights": [
+      {
+        "title": "Tanlash",
+        "text": "model/parametr bo‘yicha"
+      },
+      {
+        "title": "Yetkazish",
+        "text": "O‘zbekiston bo‘ylab"
+      },
+      {
+        "title": "To‘lov",
+        "text": "qulay usulda"
+      }
+    ],
+    "products_title": "Ehtiyot qismlarni tanlang",
+    "products_hint": "«Savatga» bosing. Savatda sonini o‘zgartirasiz.",
+    "stock_label": "Qoldiq",
+    "price_label": "Narx",
+    "cart_title": "Savat",
+    "cart_empty": "Savat bo‘sh — yuqoridan mahsulot qo‘shing.",
+    "cart_item": "Mahsulot",
+    "cart_qty": "Soni",
+    "cart_remove": "O‘chirish",
+    "cart_total": "Jami pozitsiya",
+    "cart_checkout": "Ariza berish",
+    "district_hint": "Avval hududni tanlang, keyin tumanni tanlang.",
+    "specs_title": "Xususiyatlar (misol)",
+    "spec_cards": [
+      {
+        "title": "Mosligi",
+        "text": "Model va parametr bo‘yicha."
+      },
+      {
+        "title": "Holati",
+        "text": "Yangi / ishlatilgan."
+      },
+      {
+        "title": "Yetkazish",
+        "text": "Kelishuv bo‘yicha."
+      }
+    ],
+    "gallery_title": "Tanlangan mahsulot rasmlari",
+    "gallery_lead": "Rasmlar tanlangan mahsulotga qarab o‘zgaradi. Har mahsulot uchun alohida rasm qo‘shish mumkin.",
+    "order_title": "Ariza",
+    "order_lead": "Yuborgandan so‘ng Telegramga telefon, hudud, tuman va savat keladi.",
+    "order_region_title": "Hududni tanlang (O‘zbekiston)",
+    "order_region_hint": "Hududni bosing — forma ichiga tushadi.",
+    "form": {
+      "name": "Ism",
+      "phone": "Telefon",
+      "region": "Hudud",
+      "district": "Tuman",
+      "model": "Avtokran modeli / parametrlar",
+      "message": "Izoh",
+      "submit": "Telegramga yuborish",
+      "sent": "✅ Ariza yuborildi!"
+    },
+    "footer_text": "© {year} AutoCrane Parts"
+  }
+}

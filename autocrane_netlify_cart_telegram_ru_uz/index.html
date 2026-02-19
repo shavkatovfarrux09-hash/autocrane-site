@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AutoCrane Parts</title>
+  <meta name="description" content="Запчасти и аксессуары для автокрана. Корзина, заявки в Telegram." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" id="brandTop" href="#top">AutoCrane Parts</a>
+
+      <div class="lang" aria-label="Language switcher">
+        <button id="btnRu" type="button">RU</button>
+        <button id="btnUz" type="button">UZ</button>
+      </div>
+
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Навигация">
+        <a id="navProduct" href="#product">Товары</a>
+        <a id="navCart" href="#cart">Корзина <span class="badgeSmall" id="cartCount">0</span></a>
+        <a id="navGallery" href="#gallery">Фото</a>
+        <a id="navOrder" href="#order">Заказать</a>
+        <a class="btn btn--small" id="navEdit" href="/admin/">Редактировать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="badge" id="badge"></p>
+          <h1 id="headline"></h1>
+          <p class="lead" id="subheadline"></p>
+
+          <div class="hero__cta">
+            <a class="btn" id="ctaPrimary" href="#order"></a>
+            <a class="btn btn--ghost" id="ctaSecondary" href="#gallery"></a>
+          </div>
+
+          <div class="stats" id="highlights"></div>
+        </div>
+
+        <div class="hero__card">
+          <div class="card">
+            <h3 id="contactTitle">Контакты</h3>
+            <p class="muted" id="contactLead">Нажми — и сразу напишешь/позвонишь.</p>
+
+            <a class="btn btn--ghost btn--block" id="phoneBtn" href="#">📞 <span id="phoneText"></span></a>
+            <a class="btn btn--ghost btn--block" id="tgBtn" href="#">💬 <span id="tgText"></span></a>
+
+            <hr class="sep" />
+            <a class="btn btn--block" href="#order" id="openOrderBtn">Открыть заказ</a>
+            <p class="fine">Редактирование товаров/остатка/фото: <b>/admin</b>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="product" class="section">
+      <div class="container">
+        <h2 id="productsTitle"></h2>
+        <p class="lead" id="productsHint"></p>
+        <div class="products" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section id="cart" class="section section--alt">
+      <div class="container">
+        <h2 id="cartTitle"></h2>
+        <div class="card">
+          <div id="cartEmpty" class="muted"></div>
+          <div id="cartWrap" style="display:none;">
+            <table class="table" aria-label="Cart table">
+              <thead>
+                <tr>
+                  <th id="thItem">Товар</th>
+                  <th>SKU</th>
+                  <th id="thQty">Кол-во</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="cartTable"></tbody>
+            </table>
+            <div style="display:flex; gap:12px; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-top:12px;">
+              <div class="muted"><span id="cartTotalLabel"></span>: <b id="cartTotal">0</b></div>
+              <a class="btn" href="#order" id="cartCheckoutBtn"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 id="galleryTitle"></h2>
+        <p class="lead" id="galleryLead"></p>
+        <div class="gallery" id="galleryImages"></div>
+      </div>
+    </section>
+
+    <section id="order" class="section section--alt">
+      <div class="container">
+        <h2 id="orderTitle"></h2>
+        <p class="lead" id="orderLead"></p>
+
+        <div class="two">
+          <div class="mapWrap">
+            <h3 id="regionTitle" style="margin:0 0 8px;"></h3>
+            <svg id="uzMap" viewBox="0 0 560 280" role="img" aria-label="Uzbekistan regions map (cartogram)">
+              <rect class="uzr" data-region="Qoraqalpog‘iston / Каракалпакстан" x="10" y="10" width="170" height="60" rx="14"/>
+              <text class="uzlabel" x="20" y="45">Qoraqalpog‘iston</text>
+
+              <rect class="uzr" data-region="Xorazm / Хорезм" x="190" y="10" width="120" height="60" rx="14"/>
+              <text class="uzlabel" x="200" y="45">Xorazm</text>
+
+              <rect class="uzr" data-region="Navoiy / Навои" x="320" y="10" width="110" height="60" rx="14"/>
+              <text class="uzlabel" x="330" y="45">Navoiy</text>
+
+              <rect class="uzr" data-region="Buxoro / Бухара" x="440" y="10" width="110" height="60" rx="14"/>
+              <text class="uzlabel" x="450" y="45">Buxoro</text>
+
+              <rect class="uzr" data-region="Samarqand / Самарканд" x="10" y="80" width="140" height="60" rx="14"/>
+              <text class="uzlabel" x="20" y="115">Samarqand</text>
+
+              <rect class="uzr" data-region="Qashqadaryo / Кашкадарья" x="160" y="80" width="150" height="60" rx="14"/>
+              <text class="uzlabel" x="170" y="115">Qashqadaryo</text>
+
+              <rect class="uzr" data-region="Surxondaryo / Сурхандарья" x="320" y="80" width="130" height="60" rx="14"/>
+              <text class="uzlabel" x="330" y="115">Surxondaryo</text>
+
+              <rect class="uzr" data-region="Jizzax / Джизак" x="460" y="80" width="90" height="60" rx="14"/>
+              <text class="uzlabel" x="470" y="115">Jizzax</text>
+
+              <rect class="uzr" data-region="Sirdaryo / Сырдарья" x="10" y="150" width="120" height="60" rx="14"/>
+              <text class="uzlabel" x="20" y="185">Sirdaryo</text>
+
+              <rect class="uzr" data-region="Toshkent vil. / Ташкент обл." x="140" y="150" width="150" height="60" rx="14"/>
+              <text class="uzlabel" x="150" y="185">Toshkent vil.</text>
+
+              <rect class="uzr" data-region="Toshkent sh. / Ташкент г." x="300" y="150" width="90" height="60" rx="14"/>
+              <text class="uzlabel" x="310" y="185">Toshkent</text>
+
+              <rect class="uzr" data-region="Namangan / Наманган" x="400" y="150" width="150" height="60" rx="14"/>
+              <text class="uzlabel" x="410" y="185">Namangan</text>
+
+              <rect class="uzr" data-region="Farg‘ona / Фергана" x="10" y="220" width="180" height="50" rx="14"/>
+              <text class="uzlabel" x="20" y="252">Farg‘ona</text>
+
+              <rect class="uzr" data-region="Andijon / Андижан" x="200" y="220" width="180" height="50" rx="14"/>
+              <text class="uzlabel" x="210" y="252">Andijon</text>
+            </svg>
+            <div class="mapHint" id="regionHint"></div>
+            <div class="mapHint"><span id="selectedRegionLabel"></span> <b id="selectedRegionValue">—</b></div>
+          </div>
+
+          <div class="card">
+            <form class="order" id="orderForm">
+              <div class="formRow">
+                <label>
+                  <span id="fNameLabel"></span>
+                  <input name="name" id="fName" autocomplete="name" required />
+                </label>
+                <label>
+                  <span id="fPhoneLabel"></span>
+                  <input name="phone" id="fPhone" inputmode="tel" placeholder="+998" autocomplete="tel" required />
+                </label>
+              </div>
+
+              <label>
+                <span id="fRegionLabel"></span>
+                <input name="region" id="fRegion" readonly required />
+              </label>
+
+              <label>
+                <span id="fDistrictLabel"></span>
+                <select name="district" id="fDistrict" required></select>
+              </label>
+
+              <label>
+                <span id="fModelLabel"></span>
+                <input name="model" id="fModel" placeholder="XCMG / Zoomlion / ..." required />
+              </label>
+
+              <label>
+                <span id="fMsgLabel"></span>
+                <textarea name="message" id="fMsg" rows="4"></textarea>
+              </label>
+
+              <input type="hidden" name="items_json" id="itemsJson" />
+              <button class="btn btn--block" type="submit" id="fSubmit"></button>
+              <div class="notice" id="formNotice" role="status" aria-live="polite"></div>
+
+              <p class="fine" id="districtHint"></p>
+              <p class="fine" style="margin-top:12px;">
+                Чтобы Telegram-уведомления работали, в Netlify нужно добавить переменные окружения (BOT TOKEN + CHAT ID).
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p id="footerText"></p>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
